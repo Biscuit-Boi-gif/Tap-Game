@@ -2,10 +2,9 @@ import Navbar from './Navbar';
 import Home from './Home';
 import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
 import Decode from './Decode';
-import Write from './Write';
-import BlogDetails from './BlogDetails';
+import Encode from './Encode';
 import NotFound from './NotFound';
-import D1 from './D1';
+import D1 from './decodeLevels/D1';
 
 function App() {
   return (
@@ -20,8 +19,8 @@ function App() {
             <Route path="/Decode">
               <Decode />
             </Route>
-            <Route path="/Write">
-              <Write />
+            <Route path="/Encode">
+              <Encode />
             </Route>
             <Route path="/decodeLevels/D1">
               <D1 />

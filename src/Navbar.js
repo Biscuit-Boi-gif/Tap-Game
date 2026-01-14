@@ -11,11 +11,11 @@ const Navbar = () => {
           backgroundColor: '#f1356d',
           borderRadius: '8px' 
         }}>Decode</Link>
-        <Link to="/write" style={{ 
+        <Link to="/encode" style={{ 
           color: 'white', 
           backgroundColor: '#f1356d',
           borderRadius: '8px' 
-        }}>Write</Link>
+        }}>Encode</Link>
       </div>
     </nav>
   );

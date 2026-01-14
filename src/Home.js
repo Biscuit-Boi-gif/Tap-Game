@@ -1,14 +1,14 @@
-import BlogList from "./BlogList";
+import GameButtons from "./GameButtons";
 import useFetch from "./useFetch";
 
 const Home = () => {
-  const { error, isPending, data: blogs } = useFetch('http://localhost:8000/blogs')
+  const { error, isPending, data: codes } = useFetch('http://localhost:8000/codes')
 
   return (
     <div className="home">
       { error && <div>{ error }</div> }
       { isPending && <div>Loading...</div> }
-      { blogs && <BlogList blogs={blogs} /> }
+      { codes && <GameButtons /> }
     </div>
   );
 }
